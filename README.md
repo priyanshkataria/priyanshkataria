@@ -94,7 +94,7 @@ An experimental 3D horror game developed using concepts learned during my univer
   <a href="https://github.com/priyanshkataria">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/priyansh-kataria-88013b402/">
+  <a href="[https://www.linkedin.com/in/priyansh-kataria-88013b402/](https://www.linkedin.com/in/priyansh-kataria-88013b402?utm_source=share_via&utm_content=profile&utm_medium=member_ios)">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
