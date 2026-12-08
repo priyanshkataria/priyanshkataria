@@ -33,6 +33,22 @@
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
 </p>
 
+---
+
+## 📋 Skills Overview
+
+| Skill | Category |
+|---|---|
+| Python | Programming |
+| HTML | Web Development |
+| CSS | Web Development |
+| JavaScript | Programming |
+| Bash | Shell Scripting |
+| Linux | Operating System |
+| Git & GitHub | Version Control |
+
+---
+
 **Tools & Platforms**
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
